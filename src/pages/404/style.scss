@@ -1,0 +1,38 @@
+@import "../../mixins.scss";
+
+.pageNotFound {
+    height: 100vh;
+    padding-top: 200px;
+    background-color: var(--black);
+    
+    .contentWrapper {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        
+        .bigText {
+            font-size: 100px; 
+            font-weight: 700;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            
+            @include md {
+                font-size: 150px;
+            }
+        }
+        
+        .smallText {
+            font-size: 30px;
+            font-weight: 500;
+            color: var(--text-white);
+            margin-top: 10px;
+            
+            @include md {
+                font-size: 44px;
+            }
+        }
+    }
+}
